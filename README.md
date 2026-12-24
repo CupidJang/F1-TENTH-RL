@@ -2,9 +2,9 @@
 
 Reinforcement learning agents for autonomous racing in the F1TENTH simulator.
 
-![Rainbow on Oschersleben](docs/rainbow.gif)
+![Rainbow on Oschersleben](docs/rainbow.webp)
 
-Rainbow on Oschersleben, 2 laps in 73.1 s (6x speed).
+Rainbow on Oschersleben, 2 laps in 73.1 s. Real-time clips from the run: the trajectory is from the F1TENTH simulator, drawn in 3D with MuJoCo.
 
 ## Installation
 
@@ -81,6 +81,7 @@ python evaluate.py runs/<name> --checkpoint last.pt --set env.map=SOCHI
 python evaluate.py runs/<name> --no-render
 python plot.py runs/<name> runs/<other> --show
 python tools/record_gif.py runs/<name> --out docs/<name>.gif
+python tools/render_3d.py runs/<name> --out docs/<name>.webp   # pip install mujoco
 ```
 
 The viewer draws every `render_every` steps (default 10). Use `--set render_every=1` for real-time playback.
